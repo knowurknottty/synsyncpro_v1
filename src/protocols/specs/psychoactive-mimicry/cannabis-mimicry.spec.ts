@@ -24,9 +24,9 @@ export const cannabisMimic: ProtocolSpec = {
     'Katona, I. & Freund, T.F. (2012) "Multiple functions of endocannabinoid signaling in the brain." Ann Rev Neurosci',
     'Colgin, L.L. et al. (2009) "Frequency of gamma oscillations routes flow of information in the hippocampus." Nature',
   ],
-  usageGoal: 'Enhanced color perception, touch sensitivity, and mild euphoria. Mimics CB1 receptor agonism effects on thalamic gating without substance use.',
+  usageGoal: 'Designed to enhance color perception, touch sensitivity, and mild euphoria, inspired by endocannabinoid-associated sensory states — without substance use. Audio entrainment does not act on CB1 receptors.',
   algorithmDescription: '6Hz theta base with consistent 40Hz gamma bursts for thalamic filtering modification. Theta-gamma coupling mimics the CB1 receptor agonism effect on thalamic gating, allowing more sensory information to reach conscious awareness. Warm carrier (180Hz) with spatial rotation creates immersive sensory field.',
-  researchContext: 'Cannabis primarily acts through CB1 receptors on thalamic relay neurons, reducing their filtering of sensory input. This makes colors brighter, touch more vivid, and music richer. Theta-gamma coupling (6Hz + 40Hz) naturally modulates the same thalamic gating circuits, producing similar perceptual enhancement without substance use.',
+  researchContext: 'Cannabis primarily acts through CB1 receptors on thalamic relay neurons, reducing their filtering of sensory input. This makes colors brighter, touch more vivid, and music richer. Theta-gamma coupling (6Hz + 40Hz) naturally modulates the same thalamic gating circuits, and is designed to support similar perceptual enhancement without substance use. The analogy is a design target, not a demonstrated equivalence.',
   targetBands: ['theta', 'gamma'],
   neurochemistryTargets: ['Anandamide ↑ (endocannabinoid)', 'Dopamine ↑ (reward)', 'Serotonin ↑ (mood)', 'Thalamic gating ↓ (sensory enhancement)'],
   phases: [
@@ -113,9 +113,9 @@ export const socialEase: ProtocolSpec = {
     'Phan, K.L. et al. (2008) "Cannabinoid modulation of amygdala reactivity to social signals." Neuropsychopharmacology',
     'de Vries, M. et al. (2017) "Endocannabinoids mediate social reward and interaction." Progress Neurobiol',
   ],
-  usageGoal: 'Reduced social anxiety and increased humor accessibility. Mimics cannabis social disinhibition through nested delta-theta-gamma amygdala modulation.',
+  usageGoal: 'Designed to reduce social anxiety and increase humor accessibility through nested delta-theta-gamma amygdala modulation, inspired by endocannabinoid social research — no cannabis involved, and equivalence is not claimed.',
   algorithmDescription: 'Nested delta-theta-gamma stack (2Hz/5Hz/40Hz) for oxytocin facilitation via isochronic delivery. Delta (2Hz overlay) reduces deep-layer amygdala reactivity. Theta (5Hz primary) loosens social filters. Gamma (40Hz overlay) maintains prefrontal social processing. The combination mirrors cannabis social ease without cognitive impairment.',
-  researchContext: 'Cannabis social disinhibition occurs through amygdala CB1 receptor activation, reducing threat detection of social stimuli (Phan 2008). This protocol mimics that effect through delta-theta amygdala entrainment while maintaining gamma-mediated prefrontal social processing — social ease without the foggy cognition.',
+  researchContext: 'Cannabis social disinhibition occurs through amygdala CB1 receptor activation, reducing threat detection of social stimuli (Phan 2008). This protocol aims for a similar effect through delta-theta amygdala entrainment (a design analogy, not a demonstrated equivalence) while maintaining gamma-mediated prefrontal social processing — social ease without the foggy cognition.',
   targetBands: ['theta', 'delta', 'gamma'],
   neurochemistryTargets: ['Oxytocin ↑ (social bonding)', 'GABA ↑ (amygdala inhibition)', 'Anandamide ↑ (endocannabinoid)', 'Cortisol ↓ (social fear)'],
   phases: [
@@ -176,7 +176,7 @@ export const socialEase: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Active psychosis', 'Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Severe social phobia — may need professional support first'],
     drugInteractions: ['Do NOT combine with cannabis', 'Safe with SSRIs'],
     specialPopulations: [],

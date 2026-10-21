@@ -27,7 +27,7 @@ export const professionalFocus: ProtocolSpec = {
   durationSeconds: 2100,
   evidenceLevel: 'II',
 
-  usageGoal: '+150-300% sustained focus improvement, reduced distractibility, enhanced flow state with SMR and gamma binding.',
+  usageGoal: 'Designed to support sustained focus, reduced distractibility, and flow-state access with SMR and gamma binding. Reported effect sizes in early studies are modest and vary by person.',
 
   algorithmDescription: '12-15Hz SMR (Sensorimotor Rhythm) with 40Hz Gamma and 20Hz Beta overlays using multi-modal entrainment. Targets prefrontal cortex precision with deep octave stacking for maximum neural engagement.',
 
@@ -539,7 +539,7 @@ export const metaLearning: ProtocolSpec = {
   },
 
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: ['Safe for all ages'],

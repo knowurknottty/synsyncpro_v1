@@ -42,3 +42,27 @@ export const PROTOCOL_EVIDENCE: Record<string, ProtocolEvidenceSpec> = {
 
   // anxiety_relief_v4, focus_v5_professional, etc. to be added in later batches.
 };
+
+/**
+ * Public evidence bands — the 3-band taxonomy the landing page promises.
+ * Internal Levels I–V remain the fine-grained scale; every public surface
+ * must label protocols with these bands so landing and app agree
+ * (evidence-band audit Finding 1, remediated 2026-10-21).
+ *   Levels I–II  → research-backed
+ *   Levels III–IV → experimental
+ *   Level V      → exploratory
+ */
+export type PublicEvidenceBand = 'research-backed' | 'experimental' | 'exploratory';
+
+export const PUBLIC_EVIDENCE_BANDS: Record<string, PublicEvidenceBand> = {
+  I: 'research-backed',
+  II: 'research-backed',
+  III: 'experimental',
+  IV: 'experimental',
+  V: 'exploratory',
+};
+
+export function publicEvidenceBand(level?: string | null): PublicEvidenceBand | null {
+  if (!level) return null;
+  return PUBLIC_EVIDENCE_BANDS[level] ?? null;
+}

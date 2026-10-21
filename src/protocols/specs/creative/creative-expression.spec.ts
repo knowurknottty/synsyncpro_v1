@@ -96,7 +96,7 @@ export const creativeFlow: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Psychosis — monitor for loosening of associations'],
     drugInteractions: [],
     specialPopulations: [],
@@ -184,7 +184,7 @@ export const musicalInspiration: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Auditory processing disorders — adjust volume carefully'],
     drugInteractions: [],
     specialPopulations: [],

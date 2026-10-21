@@ -74,7 +74,7 @@ export const smrMu: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Parkinson\'s disease (SMR disrupted at baseline — consult neurologist)', 'Narcolepsy (may intensify drowsiness)'],
     drugInteractions: ['Beta-blockers reduce SMR amplitude; reduced efficacy expected'],
     specialPopulations: ['Athletes: excellent adjunct to sport-specific practice; use before/during skill drills'],

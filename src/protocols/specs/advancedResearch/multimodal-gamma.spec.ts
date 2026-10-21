@@ -180,7 +180,7 @@ export const mgs40: ProtocolSpec = {
     'Kim, T. et al. (2021) "40 Hz flickering light for Alzheimer\'s disease." Ann. Clin. Transl. Neurol.',
     'Garcia-Argibay, M. et al. (2019) "Efficacy of binaural auditory beats in cognition, anxiety, and pain." Psych. Res. 270:244.',
   ],
-  usageGoal: 'Drive whole-brain 40 Hz gamma synchrony via combined binaural beats + isochronic tones. Targets ASSR (Auditory Steady-State Response) for cognitive enhancement, neuroprotection, and Alzheimer\'s risk reduction.',
+  usageGoal: 'Drive whole-brain 40 Hz gamma synchrony via combined binaural beats + isochronic tones. Targets ASSR (Auditory Steady-State Response) for cognitive support. Alzheimer\'s-related gamma findings come from animal and preclinical research; no human disease-risk reduction has been shown.',
   algorithmDescription: '🔴 PHOTOSENSITIVITY SCREEN REQUIRED for visual component. Audio-only is safe. Three phases: 1-min gamma ramp (20→40 Hz), 13-min dual-delivery 40 Hz (binaural carrier + isochronic pulses), 1-min alpha return (10 Hz). Hybrid delivery maximises ASSR amplitude.',
   researchContext: '40 Hz gamma is the brain\'s "binding frequency" — synchronises distributed cortical networks. Iaccarino et al. (2016) showed 40 Hz light flicker reduced amyloid-β and phospho-tau in mice; Martorell (2019) combined audio+visual for stronger effect. Human ASSR studies confirm reliable 40 Hz entrainment via binaural and isochronic auditory stimulation.',
   targetBands: ['gamma'],

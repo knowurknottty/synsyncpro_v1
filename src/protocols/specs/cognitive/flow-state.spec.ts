@@ -202,7 +202,7 @@ export const flowRelease: ProtocolSpec = {
     delivery: 'whispered',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: [],
@@ -330,7 +330,7 @@ export const flowHarvest: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: [],

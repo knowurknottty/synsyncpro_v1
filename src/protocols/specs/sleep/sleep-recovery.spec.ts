@@ -29,7 +29,7 @@ export const deepSleepDelta: ProtocolSpec = {
   category: 'sleep_recovery',
   evidenceLevel: 'I',
 
-  usageGoal: 'Fall asleep 50% faster, increase deep sleep (N3) duration by 40%, wake feeling restored. Clinical studies show significant improvement in sleep quality.',
+  usageGoal: 'Designed to help you fall asleep faster and may increase deep sleep (N3) duration; may support more restorative sleep. Individual results vary — not a treatment for sleep disorders.',
 
   algorithmDescription: '3Hz delta binaural beats with 0.25Hz infraslow modulation to shorten sleep latency and extend N3 deep sleep stage. Enhanced with deep octave stacking and breathe spatial motion for maximum entrainment depth.',
 
@@ -170,7 +170,7 @@ export const napOptimizer: ProtocolSpec = {
   },
 
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Heavy machinery operation immediately after use (wait 5-10 minutes)'],
     drugInteractions: [],
     specialPopulations: []

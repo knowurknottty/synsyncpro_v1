@@ -61,7 +61,7 @@ export const hci639: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Severe PTSD with hypervigilance (HRV entrainment may amplify body-awareness — use with care)'],
     drugInteractions: [],
     specialPopulations: [],
@@ -202,7 +202,7 @@ export const gmu15: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Narcolepsy (infraslow + delta may trigger sleep during day)', 'Severe dissociation (grounding work first)'],
     drugInteractions: [],
     specialPopulations: [],
