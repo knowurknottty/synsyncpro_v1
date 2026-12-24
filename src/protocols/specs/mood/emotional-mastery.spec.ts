@@ -178,7 +178,7 @@ export const confidenceRebuilding: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: ['Safe for all populations'],
@@ -270,7 +270,7 @@ export const meditationDeepening: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: ['Safe for all. Helpful for depression-related meditation blocks.'],

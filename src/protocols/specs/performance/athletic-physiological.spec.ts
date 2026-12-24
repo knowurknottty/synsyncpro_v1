@@ -166,7 +166,7 @@ export const recoveryAccelerator: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: ['Safe with all supplements and recovery aids'],
     specialPopulations: ['Safe for all athletes'],
@@ -245,7 +245,7 @@ export const vagusNerveReset: ProtocolSpec = {
     delivery: 'spoken',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Very low blood pressure (vagal activation may lower further)'],
     drugInteractions: ['Safe with most medications', 'May enhance effects of blood pressure medication'],
     specialPopulations: ['Excellent for chronic stress', 'Safe during pregnancy'],
@@ -505,7 +505,7 @@ export const muscleTensionRelease: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: ['Safe with all recovery supplements and NSAIDs'],
     specialPopulations: ['Safe for all athletes post-workout'],
@@ -675,7 +675,7 @@ export const circadianMaster: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: ['May interact with melatonin supplements (adjust timing)', 'Safe with most medications'],
     specialPopulations: ['Shift workers', 'Frequent travelers', 'Those with seasonal affective disorder'],

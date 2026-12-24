@@ -26,9 +26,9 @@ export const neuroRecovery: ProtocolSpec = {
     'Scott, W. et al. (2005) "Alpha-theta neurofeedback in mixed-substance populations"',
     'Sokhadze, E. et al. (2008) "EEG Biofeedback as Treatment for Substance Use Disorders"',
   ],
-  usageGoal: 'Process underlying trauma and reduce craving loops. 80% long-term abstinence rate (Peniston 1989). Subconscious reprogramming via hypnagogic access.',
+  usageGoal: 'Designed to support trauma processing and reduce craving loops, drawing on alpha-theta neurofeedback research (Peniston 1989). Best used with professional support — not a standalone addiction treatment.',
   algorithmDescription: 'Classic Peniston Protocol: Alpha stabilization (10Hz) → slow crossover into Theta (5-7Hz) for hypnagogic subconscious access. The long 15-minute ramp is critical — this gradual descent is what produces the 80% abstinence rates.',
-  researchContext: 'Peniston & Kulkosky (1989) is the GOLD STANDARD: 80% long-term abstinence in severe alcoholics vs 20% control. Higher than inpatient rehab, CBT, or 12-step alone. Scott (2005) replicated in mixed-substance populations. Mechanism: theta state bypasses conscious defenses protecting addictive behavior, allows trauma reprocessing and reward circuit reset.',
+  researchContext: 'Peniston & Kulkosky (1989) reported 80% long-term abstinence in a small sample of people with severe alcoholism vs 20% control; Scott (2005) reported related findings in mixed-substance populations. Sample sizes were small and replication is limited — promising, not settled. Mechanism: theta state bypasses conscious defenses protecting addictive behavior, allows trauma reprocessing and reward circuit reset.',
   targetBands: ['alpha', 'theta'],
   neurochemistryTargets: ['Dopamine recalibration', 'GABA ↑', 'Serotonin ↑', 'Cortisol ↓'],
   phases: [
@@ -156,7 +156,7 @@ export const acuteCraving: ProtocolSpec = {
     delivery: 'spoken',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Not for bedtime (high-beta disrupts sleep)', 'If already agitated, use Somatic Safety instead', 'Max 4-5x/day'],
     drugInteractions: ['Safe with most medications'],
     specialPopulations: ['All populations in recovery'],
@@ -243,7 +243,7 @@ export const dopamineReset: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Acute withdrawal (stabilize first)'],
     drugInteractions: ['Safe with most medications'],
     specialPopulations: ['All populations'],
@@ -400,7 +400,7 @@ export const cravingInterrupter: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['High anxiety — SMR-gamma may feel intense', 'Insomnia — avoid near bedtime'],
     drugInteractions: ['Safe with most medications'],
     specialPopulations: ['All populations in active recovery'],
@@ -564,7 +564,7 @@ export const liverDetoxVibration: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Active liver failure — seek medical care', 'Nausea — ultra-low frequencies may intensify temporarily'],
     drugInteractions: ['Safe alongside detox medications'],
     specialPopulations: [],

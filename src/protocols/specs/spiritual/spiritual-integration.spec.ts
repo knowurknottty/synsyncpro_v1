@@ -182,7 +182,7 @@ export const gratitudePresence: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: [],

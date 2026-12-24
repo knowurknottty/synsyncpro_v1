@@ -87,7 +87,7 @@ export const empathicResonance: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Active grief — may intensify emotions', 'Codependency patterns — maintain healthy boundaries'],
     drugInteractions: [],
     specialPopulations: [],
@@ -171,7 +171,7 @@ export const socialConfidence: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Mania or hypomania — beta activation may exacerbate'],
     drugInteractions: [],
     specialPopulations: [],
@@ -349,7 +349,7 @@ export const empathyDeepener: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Codependency — maintain healthy boundaries', 'Active grief — may intensify'],
     drugInteractions: [],
     specialPopulations: ['Couples', 'Therapists', 'Caregivers'],

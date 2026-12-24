@@ -213,7 +213,7 @@ export const geometricVisualGateway: ProtocolSpec = {
 // ─── 3. Mystical Experience Protocol ───────────────────────────────
 export const mysticalExperienceGenerator: ProtocolSpec = {
   id: 'mystical_experience_generator',
-  name: 'Mystical Experience Protocol',
+  name: 'Mystical Experience Mimicry Protocol',
   category: 'psychedelic_mimicry',
   version: '2.0.0',
   durationSeconds: 1500,
@@ -222,9 +222,9 @@ export const mysticalExperienceGenerator: ProtocolSpec = {
     'Griffiths, R.R. et al. (2006) "Psilocybin can occasion mystical-type experiences." Psychopharmacology',
     'Barrett, F.S. & Griffiths, R.R. (2018) "Classic hallucinogens and mystical experiences." Current Psychiatry Reports',
   ],
-  usageGoal: 'Overwhelming sense of sacredness and meaning flooding. Mimics the neurochemistry of mystical experience through theta-gamma-solfeggio triad.',
+  usageGoal: 'Designed to evoke a sense of sacredness and meaning flooding, inspired by mystical-experience research, through a theta-gamma-solfeggio triad. No psychedelic neurochemistry is replicated.',
   algorithmDescription: '7Hz theta primary over 200Hz carrier with 40Hz gamma overlay and 528Hz biological resonance harmonic stacking. The theta-gamma coupling with solfeggio enrichment creates a convergent neural state resembling 5-HT2A agonist-mediated mystical experiences. Deep spatial rotation generates immersive sacred-space field.',
-  researchContext: 'Mimics the neurochemistry of mystical experience. Griffiths\' psilocybin studies show mystical experiences correlate with specific EEG patterns: theta dominance, gamma bursts, and decreased DMN coherence. This protocol targets the same signatures using entrainment to approximate the "complete" mystical experience (unity, sacredness, noetic quality, transcendence of time/space).',
+  researchContext: 'Inspired by EEG signatures correlated with mystical experience. Griffiths\' psilocybin studies show mystical experiences correlate with specific EEG patterns: theta dominance, gamma bursts, and decreased DMN coherence. This protocol targets the same signatures using entrainment to approximate the "complete" mystical experience (unity, sacredness, noetic quality, transcendence of time/space).',
   targetBands: ['theta', 'gamma'],
   neurochemistryTargets: ['serotonin', 'DMT', 'endorphins', 'oxytocin', 'anandamide'],
   phases: [

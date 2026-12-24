@@ -80,7 +80,7 @@ export const stereoVerify: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: [],
@@ -136,7 +136,7 @@ export const iapfDetection: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
     drugInteractions: [],
     specialPopulations: [],

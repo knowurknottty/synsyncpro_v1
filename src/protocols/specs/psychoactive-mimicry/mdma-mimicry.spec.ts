@@ -24,9 +24,9 @@ export const mdmaMimic: ProtocolSpec = {
     'Mithoefer, M.C. et al. (2019) "MDMA-assisted psychotherapy for PTSD." Lancet Psychiatry',
     'Gamma, A. et al. (2000) "5-HT modulates emotional processing after MDMA." Ann NY Acad Sci',
   ],
-  usageGoal: 'Reduced emotional defenses and deep warmth toward self and others. Replicates MDMA\'s entactogenic quality via raphe nuclei entrainment.',
+  usageGoal: 'Designed to reduce emotional defenses and evoke deep warmth toward self and others, inspired by entactogenic states — via raphe nuclei entrainment, with no MDMA or serotonergic drug action.',
   algorithmDescription: '5Hz theta base coupled with 7Hz theta-alpha overlay and 40Hz gamma targeting serotonergic nuclei. Heavy stochastic jitter creates organic, wave-like fluctuations mimicking serotonin release dynamics. Spatial rotation generates immersive warmth field. Deep octave layering enriches the harmonic environment.',
-  researchContext: 'Replicates MDMA\'s entactogenic warmth via raphe nuclei entrainment. Theta-gamma coupling with serotonergic resonance frequencies induces natural release of serotonin and oxytocin. The 528Hz (DNA repair/transformation) solfeggio overlay amplifies heart-opening effects.',
+  researchContext: 'Designed to evoke entactogenic-style warmth via raphe nuclei entrainment. Theta-gamma coupling is intended to support serotonergic and oxytocin-associated states; no drug-equivalent neurochemical release has been demonstrated. The 528Hz solfeggio overlay is a traditional accompaniment, not a DNA-repair mechanism.',
   targetBands: ['theta', 'gamma'],
   neurochemistryTargets: ['serotonin', 'oxytocin', 'dopamine', 'endorphins'],
   phases: [

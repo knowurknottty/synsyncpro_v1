@@ -329,7 +329,7 @@ export const parasympatheticDominance: ProtocolSpec = {
   },
 
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: [],
   },
 
@@ -400,7 +400,7 @@ export const sympatheticReset: ProtocolSpec = {
   },
 
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Severe anxiety (may need grounding)'],
   },
 
@@ -471,7 +471,7 @@ export const neuroImmuneIntegration: ProtocolSpec = {
   },
 
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Autoimmune disorders (consult physician)'],
   },
 

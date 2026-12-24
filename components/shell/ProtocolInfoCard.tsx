@@ -1,6 +1,7 @@
 import React from 'react';
 import { Play, Pause, Target, Clock, ShieldAlert } from 'lucide-react';
 import { Protocol } from '../../types.ts';
+import { publicEvidenceBand } from '../../constants-evidence.ts';
 
 /**
  * Shared protocol information card used by both DesktopApp and MobileApp.
@@ -44,6 +45,11 @@ export const ProtocolInfoCard: React.FC<ProtocolInfoCardProps> = React.memo(({
             {protocol.evidenceLevel && (
               <span className={`${badgeSize} font-mono font-bold px-2 py-1 rounded bg-neuro-500/10 border border-neuro-500/30 text-neuro-400`}>
                 Level {protocol.evidenceLevel}
+              </span>
+            )}
+            {publicEvidenceBand(protocol.evidenceLevel) && (
+              <span className={`${badgeSize} font-mono font-bold px-2 py-1 rounded bg-neuro-500/10 border border-neuro-500/30 text-neuro-400`}>
+                {publicEvidenceBand(protocol.evidenceLevel)}
               </span>
             )}
             <span className={`${badgeSize} font-mono font-bold px-2 py-1 rounded bg-neuro-accent/10 border border-neuro-accent/30 text-neuro-accent`}>

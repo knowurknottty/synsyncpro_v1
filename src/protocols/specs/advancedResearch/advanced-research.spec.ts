@@ -277,7 +277,7 @@ export const schumannSync: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Pacemaker or implanted electrical devices — Schumann resonance protocols involve low-frequency electromagnetic concepts'],
     drugInteractions: [],
     specialPopulations: [],
@@ -759,7 +759,7 @@ export const interbrainSync: ProtocolSpec = {
     delivery: 'internal',
   },
   contraindications: {
-    absolute: [],
+    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
     relative: ['Codependency patterns — monitor boundary dissolution', 'Social anxiety — gradual exposure recommended'],
     drugInteractions: [],
     specialPopulations: ['Both participants should be consenting adults'],
