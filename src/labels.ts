@@ -272,6 +272,45 @@ export function getEvidenceStars(level: string): number {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
+// EVIDENCE GRADE LABELS — Grade 1–3 canonical scale (SCALE-REVISION.md,
+// 2026-12-24). Public surfaces show Grade 1–3 + speculative flag only;
+// EVIDENCE_LABELS above is internal legacy during migration.
+// ─────────────────────────────────────────────────────────────────────────────
+
+export const GRADE_LABELS = {
+  1: {
+    guided: 'Early Evidence',
+    expert: 'Grade 1',
+    description:
+      'Similar-study confidence: evidence from similar studies supports that this should work. No directly-matching study attached yet.',
+  },
+  2: {
+    guided: 'Supported by a Study',
+    expert: 'Grade 2',
+    description:
+      'At least one directly-matching peer-reviewed study is attached and reachable.',
+  },
+  3: {
+    guided: 'Strongly Supported',
+    expert: 'Grade 3',
+    description:
+      'Three or more peer-reviewed studies are attached and reachable, pointing to effectiveness and efficiency.',
+  },
+} as const;
+
+export const UNGRADED_EVIDENCE_LABEL = 'Not yet graded';
+export const FUNCTIONAL_EVIDENCE_LABEL = 'Functional — verified by measurement';
+
+/**
+ * Get public grade label for current UI mode
+ */
+export function getGradeLabel(grade: number, mode: UIMode): string {
+  const config = GRADE_LABELS[grade as keyof typeof GRADE_LABELS];
+  if (!config) return UNGRADED_EVIDENCE_LABEL;
+  return mode === 'guided' ? config.guided : config.expert;
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
 // EMPTY STATES
 // ─────────────────────────────────────────────────────────────────────────────
 
