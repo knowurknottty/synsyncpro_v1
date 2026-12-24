@@ -203,7 +203,7 @@ export const PROTOCOL_GRADES: Record<string, ProtocolGrade> = {
     grade: null,
     status: 'adjudication-open',
     speculative: false,
-    basis: 'Adjudication open (2026-12-24 grading pass): the join verified none of the spec citations for this protocol (0 of 2). The 2 evidence-registry DOIs were outside the join: 10.1038/nature05278 (Marshall et al. 2006), which the join verified as a citation of deep_sleep_v4, not of this protocol — a possible registry misassignment — and 10.1038/s41598-024-76059-9, not covered by the join. No grade until those records are adjudicated.',
+    basis: 'Adjudication open (2026-12-24 grading pass): the join verified none of the spec citations for this protocol (0 of 2). Correction recorded 2026-12-24 (Kirk decision, batch item 4 — "Correct in registry"): the Marshall et al. 2006 DOI (10.1038/nature05278) formerly carried in this protocol\u2019s evidence-registry entry has been removed from its basis and stands reassigned to deep_sleep_v4, whose spec citation the join verified it to be (PMID 17086200). The remaining evidence-registry DOI (10.1038/s41598-024-76059-9) was not covered by the join. No grade until this protocol\u2019s own records are adjudicated.',
   },
   deep_sleep_v4: {
     legacyLevel: 'II',

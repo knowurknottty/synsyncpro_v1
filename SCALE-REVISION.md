@@ -381,7 +381,7 @@ direct-match study. Identifiers are DOI unless marked PMID.
 | `communication_clarity` | Tier C only: Beauchene et al. 2016 by author-year (pile record 10.1371/journal.pone.0166630); the cited title (gamma tACS, verbal fluency) describes different work — identity unproven | Original bibliography recovery, or Kirk adjudicating the intended paper |
 | `confidence_builder` | Tier C only: Beauchene et al. 2016 (same pile record); cited title (40 Hz gamma tACS, self-efficacy) describes different work | Same |
 | `confidence_rebuild` | Tier C: Beauchene et al. 2016 (same pile record); second citation unverified | Same |
-| `deep_sleep_delta` | Join verified none of its spec citations (0 of 2). Its evidence-registry DOIs sit outside the join — and one of them, 10.1038/nature05278 (Marshall et al. 2006), was verified by the join as a citation of `deep_sleep_v4`, not of this protocol: a possible registry misassignment. The other (10.1038/s41598-024-76059-9) is not covered by the join | A verification pass over `protocol-evidence-registry.ts` |
+| `deep_sleep_delta` | Join verified none of its spec citations (0 of 2). Its evidence-registry DOIs sit outside the join — and one of them, 10.1038/nature05278 (Marshall et al. 2006), was verified by the join as a citation of `deep_sleep_v4`, not of this protocol: a possible registry misassignment (corrected 2026-12-24 — see Corrections this pass records). The other (10.1038/s41598-024-76059-9) is not covered by the join | A verification pass over `protocol-evidence-registry.ts` |
 | `focus_v5_professional` | Tier C only: Beauchene et al. 2016 (same pile record); plus its evidence-registry DOI (10.3390/brainsci11020217) outside the join | Bibliography recovery / evidence-registry verification pass |
 | `neuro_analgesia` | Tier C only: Ecsy et al. 2017 by author-year (pile record 10.1002/ejp.960, alpha stimulation and pain perception); the cited title (Neural Mechanisms of Chronic Pain) does not corroborate it | Same |
 | `neuro_focus_12` | Its one verified citation, Blanke & Mohr 2005 on out-of-body experience neurology (PMID 16019077), cannot be matched to the protocol's claim from the grading inputs — the name asserts focus, the paper concerns OBEs | Adjudication against the spec claim text |
@@ -411,7 +411,17 @@ and `deep_sleep_delta` stay open.
   DOI (10.1111/ejn.12760) was not confirmed by the join for either
   protocol; both grades rest on Chaieb 2015 (10.3389/fpsyt.2015.00070).
 - `deep_sleep_delta`: possible evidence-registry misassignment of
-  Marshall et al. 2006 — see Open adjudications.
+  Marshall et al. 2006 — see Open adjudications. **Corrected
+  2026-12-24 (Kirk decision, batch item 4 — "Correct in registry"):**
+  the Marshall et al. 2006 source (DOI 10.1038/nature05278) was removed
+  from `deep_sleep_delta`'s entry in `protocol-evidence-registry.ts`,
+  with the correction recorded in that entry, and stands reassigned to
+  `deep_sleep_v4`, whose spec citation the join verified it to be
+  (PMID 17086200); `deep_sleep_v4`'s Grade 2 basis (Ngo 2013 direct +
+  Marshall 2006 similar) is unchanged. `deep_sleep_delta` remains
+  adjudication-open: its own 2 spec citations are unverified (0 of 2)
+  and its remaining registry DOI (10.1038/s41598-024-76059-9) is not
+  covered by the join.
 - `gratitude_presence`: the join records the Emmons & McCullough DOI
   with a doubled slash (10.1037//0022-3514.84.2.377); the grade cites
   PMID 12585811. Fix the DOI string at attach time.
