@@ -28,16 +28,19 @@ export const PROTOCOL_EVIDENCE_REGISTRY: ProtocolEvidenceSpec[] = [
     ],
     mechanismSummary:
       'Delta-frequency (0.5-4 Hz) auditory entrainment guides thalamocortical networks toward slow oscillations characteristic of deep sleep. Slow-wave enhancement supports glymphatic clearance and synaptic homeostasis.',
-    evidenceLevel: 'I', // Marshall et al. 2006 Nature = gold-standard RCT, source file 69.
+    evidenceLevel: 'I', // Legacy level as landed; its former Marshall et al. 2006 justification was removed by the 2026-12-24 correction below. Canonical grade status lives in protocol-grade-registry.ts (adjudication-open).
     evidenceGrade: 'A',
     sources: [
-      {
-        type: 'RCT',
-        citation:
-          'Marshall, L., Helgadóttir, H., Mölle, M., & Born, J. (2006). Boosting slow oscillations during sleep potentiates memory. Nature, 444(7119), 610-613.',
-        doiOrUrl: 'https://doi.org/10.1038/nature05278',
-        note: 'Gold-standard RCT: 0.75 Hz stimulation during sleep increased slow-wave activity and memory consolidation.',
-      },
+      // CORRECTION 2026-12-24 (Kirk decision, batch item 4: "Correct in registry").
+      // Removed from this entry: Marshall, L., Helgadóttir, H., Mölle, M., & Born, J.
+      // (2006), "Boosting slow oscillations during sleep potentiates memory," Nature
+      // 444(7119), 610-613, DOI 10.1038/nature05278 — formerly the first source here,
+      // noted as "Gold-standard RCT" and cited as the basis for evidenceLevel 'I'.
+      // The 2026-12-24 evidence join (SYNSYNC-EVIDENCE-JOIN.md) verified that paper
+      // as a spec citation of deep_sleep_v4 (its ci0; PMID 17086200), not of this
+      // protocol, and verified 0 of this protocol's own 2 spec citations. The DOI
+      // stands reassigned to deep_sleep_v4; it is no longer part of this protocol's
+      // evidence basis. This protocol's remaining sources are unchanged.
       {
         type: 'MetaAnalysis',
         citation:

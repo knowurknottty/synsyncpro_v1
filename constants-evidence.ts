@@ -66,3 +66,18 @@ export function publicEvidenceBand(level?: string | null): PublicEvidenceBand | 
   if (!level) return null;
   return PUBLIC_EVIDENCE_BANDS[level] ?? null;
 }
+
+/**
+ * SUPERSEDED as the public scale (2026-12-24, SCALE-REVISION.md):
+ * the canonical public scale is now Grade 1–3 (Arabic, ascending),
+ * stamped 2026-12-21 — Grade 1 = similar-study confidence; Grade 2 =
+ * >=1 directly-matching peer-reviewed study attached + reachable;
+ * Grade 3 = >=3 attached + reachable. PUBLIC_EVIDENCE_BANDS remains
+ * as a legacy derivation over internal Levels I–V during migration
+ * only; per-protocol grades live in
+ * src/specs/protocol-grade-registry.ts. No protocol currently holds a
+ * confirmed Grade 1–3 — attachment is 0/101 reachable in the audited
+ * record and adjudication is pending. See SCALE-REVISION.md for the
+ * full per-protocol migration table.
+ */
+export type EvidenceGrade = 1 | 2 | 3;
