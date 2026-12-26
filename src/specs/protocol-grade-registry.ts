@@ -366,13 +366,6 @@ export const PROTOCOL_GRADES: Record<string, ProtocolGrade> = {
     speculative: false,
     basis: 'PWA-only protocol (kept + ported per Decision 3, 2026-12-21). No reachable DOI; ungraded pending attachment.',
   },
-  hyperfocus_ultimate_concentration: {
-    legacyLevel: 'III',
-    grade: 1,
-    status: 'graded',
-    speculative: false,
-    basis: 'Grade 1 confirmed by the 2026-12-24 evidence join: 2 similar studies — Gruzelier 2009 (DOI 10.1007/s10339-008-0248-5), Egner & Gruzelier 2004 (DOI 10.1016/s1388-2457(03)00353-5). Neurofeedback attention evidence; delivery differs.',
-  },
   iapf_detection: {
     legacyLevel: 'II',
     grade: null,
@@ -428,13 +421,6 @@ export const PROTOCOL_GRADES: Record<string, ProtocolGrade> = {
     status: 'graded',
     speculative: false,
     basis: 'Grade 1 confirmed by the 2026-12-24 evidence join: 1 similar study — Lutz et al. 2004, gamma synchrony in long-term meditators (DOI 10.1073/pnas.0407401101); mechanism only.',
-  },
-  iso_focus_block: {
-    legacyLevel: 'II',
-    grade: 1,
-    status: 'graded',
-    speculative: false,
-    basis: 'Grade 1 confirmed by the 2026-12-24 evidence join: 1 similar study — Vernon et al. 2003, neurofeedback training and cognitive performance (DOI 10.1016/s0167-8760(02)00091-0); delivery differs.',
   },
   iso_meditation_anchor: {
     legacyLevel: 'II',
@@ -702,13 +688,6 @@ export const PROTOCOL_GRADES: Record<string, ProtocolGrade> = {
     speculative: false,
     basis: 'Ungraded (2026-12-24 grading pass): one citation is identity-confirmed and reachable — Phan et al. 2008 (DOI 10.1523/jneurosci.5603-07.2008) — but adjudicated unrelated: cannabinoid modulation of amygdala reactivity is a pharmacology study, not evidence for a delta-theta audio protocol. The other citation is unverified.',
   },
-  speaker_focus_isochronic: {
-    legacyLevel: 'III',
-    grade: 1,
-    status: 'graded',
-    speculative: false,
-    basis: 'Grade 1 confirmed by the 2026-12-24 evidence join: 1 similar study — Huang & Charyton 2008, comprehensive review of brainwave-entrainment effects (PMID 18780583); not specific to focus outcomes.',
-  },
   speaker_relaxation_isochronic: {
     legacyLevel: 'III',
     grade: 1,
@@ -722,13 +701,6 @@ export const PROTOCOL_GRADES: Record<string, ProtocolGrade> = {
     status: 'functional',
     speculative: false,
     basis: 'Calibration/Setup protocol — verified by measurement; carries no evidence grade (rubric, Decision 1, 2026-12-21). The 2026-12-24 join verified its citation (Klimesch 1999, DOI 10.1016/s0165-0173(98)00056-3); the rubric still assigns calibration protocols no grade.',
-  },
-  sustained_focus_activator: {
-    legacyLevel: 'II',
-    grade: 1,
-    status: 'graded',
-    speculative: false,
-    basis: 'Grade 1 confirmed by the 2026-12-24 evidence join: 2 similar studies — Arns et al. 2009 (DOI 10.1177/155005940904000311), Vernon et al. 2003 (DOI 10.1016/s0167-8760(02)00091-0). Neurofeedback attention evidence; delivery differs.',
   },
   sympathetic_reset: {
     legacyLevel: 'III',

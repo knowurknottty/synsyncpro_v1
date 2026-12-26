@@ -18,14 +18,14 @@ export { EMOTIONAL_MASTERY_SPECS, emotionalProcessing, confidenceRebuilding, med
 export { ATHLETIC_SPECS, PHYSIOLOGICAL_SPECS, athleticConfidence, recoveryAccelerator, vagusNerveReset, reactionTimeSharpener, enduranceEnhancer, muscleTensionRelease, cellularRegeneration, circadianMaster } from './performance/athletic-physiological.spec';
 export { ALTERED_STATES_SPECS, SPECULATIVE_SPECS, pinealResonance, dmtGateway, lucidDream } from './consciousness/consciousness-exploration.spec';
 export { CALIBRATION_SPECS, stereoVerify, iapfDetection } from './calibration/calibration.spec';
-export { ISOCHRONIC_SPEAKERS_SPECS, speakerFocus, speakerRelaxation, isoSettleCalm, isoBreathingPacing, isoMeditationAnchor, isoSleepOnset, isoFocusBlock, isoAlertnessBurst, isoEnergyHype, isoDistractionRelief } from './audio/isochronic-speakers.spec';
+export { ISOCHRONIC_SPEAKERS_SPECS, speakerRelaxation, isoSettleCalm, isoBreathingPacing, isoMeditationAnchor, isoSleepOnset, isoAlertnessBurst, isoEnergyHype, isoDistractionRelief } from './audio/isochronic-speakers.spec';
 export { SLEEP_RECOVERY_SPECS, deepSleepDelta, napOptimizer, remEnhancer, circadianReset, sleepMaintenance } from './sleep/sleep-recovery.spec';
 export { RELATIONSHIP_SOCIAL_SPECS, empathicResonance, socialConfidence, communicationClarity, empathyDeepener } from './interpersonal/relationship-social.spec';
 export { CREATIVE_EXPRESSION_SPECS, creativeFlow, musicalInspiration } from './creative/creative-expression.spec';
 export { SPIRITUAL_INTEGRATION_SPECS, deepMeditation, gratitudePresence } from './spiritual/spiritual-integration.spec';
 export { ADVANCED_RESEARCH_SPECS, crossFrequencyCoupling, infraslowOscillation, schumannSync, remoteViewing, neuroFocus10, neuroFocus12, neuroFocus15, interbrainSync } from './advancedResearch/advanced-research.spec';
 export { MDMA_MIMICRY_SPECS, mdmaMimic, empathyExpansion, entacticWarmth } from './psychoactive-mimicry/mdma-mimicry.spec';
-export { STIMULANT_MIMICRY_SPECS, stimulantMimic, motivationDopamineDrive, hyperfocusUltimate } from './psychoactive-mimicry/stimulant-mimicry.spec';
+export { STIMULANT_MIMICRY_SPECS, motivationDopamineDrive } from './psychoactive-mimicry/stimulant-mimicry.spec';
 export { PSYCHEDELIC_MIMICRY_SPECS, psychedelicMimic, geometricVisualGateway, mysticalExperienceGenerator } from './psychoactive-mimicry/psychedelic-mimicry.spec';
 export { CANNABIS_MIMICRY_SPECS, cannabisMimic, socialEase, introspectionInsight } from './psychoactive-mimicry/cannabis-mimicry.spec';
 export { MULTIMODAL_GAMMA_SPECS, tgCfc, tiPbm, mgs40 } from './advancedResearch/multimodal-gamma.spec';

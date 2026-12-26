@@ -12,102 +12,6 @@ import type { ProtocolSpec } from '../../../audio/dsp/types';
 import { phase } from '../../../audio/dsp/phase-builder';
 import { CARRIERS, DSP_DEFAULTS, SOLFEGGIO, OVERLAY_PRESETS } from '../../../audio/dsp/constants';
 
-// ─── 1. Speaker Focus Session ──────────────────────────────────────
-export const speakerFocus: ProtocolSpec = {
-  id: 'speaker_focus_isochronic',
-  name: 'Speaker Focus (Isochronic)',
-  category: 'isochronic_speakers',
-  version: '2.0.0',
-  durationSeconds: 1800,
-  evidenceLevel: 'III',
-  citations: [
-    'Huang, T.L. & Charyton, C. (2008) "A comprehensive review of the psychological effects of brainwave entrainment." Alternative Therapies in Health and Medicine',
-  ],
-  usageGoal: 'Enhance focus and concentration using isochronic tones playable through speakers. No headphones required.',
-  algorithmDescription: 'Progressive isochronic entrainment from alpha relaxation (10Hz) through SMR (14Hz) to low-beta focus (18Hz). Uses amplitude-modulated pulses audible through any speaker system.',
-  researchContext: 'Isochronic tones produce cortical entrainment comparable to binaural beats without requiring stereo separation. Suitable for open-office environments, group sessions, or users who cannot wear headphones.',
-  targetBands: ['alpha', 'smr', 'beta'],
-  neurochemistryTargets: ['acetylcholine', 'norepinephrine'],
-  phases: [
-    phase(0, 'Alpha Settling')
-      .duration(300)
-      .beat(10)
-      .carrier(CARRIERS.neutral)
-      .isochronic(0.5)
-      .noise('pink', 0.12)
-      .noCarrierOctaves()
-      .purpose('Gentle alpha isochronic to settle the mind before focus ramp')
-      .build(),
-
-    phase(1, 'SMR Bridge')
-      .duration(300)
-      .beat([10, 14])
-      .carrier(CARRIERS.bright)
-      .isochronic(0.45)
-      .noise('pink', 0.10)
-      .gentleCarrierOctaves()
-      .purpose('Ramp from alpha to SMR for motor stillness and impulse control')
-      .build(),
-
-    phase(2, 'Low Beta Focus')
-      .duration(600)
-      .beat(18)
-      .carrier(CARRIERS.bright)
-      .isochronic(0.4)
-      .noise('pink', 0.08)
-      .gentleCarrierOctaves()
-      .overlays([SOLFEGGIO.SOL], 0.08)
-      .purpose('Sustained low-beta isochronic for deep focused attention')
-      .build(),
-
-    phase(3, 'Focus Sustain')
-      .duration(300)
-      .beat(16)
-      .carrier(CARRIERS.bright)
-      .isochronic(0.45)
-      .noise('pink', 0.06)
-      .gentleCarrierOctaves()
-      .purpose('Maintain focused state at slightly lower beta for sustainability')
-      .build(),
-
-    phase(4, 'Cool Down')
-      .duration(300)
-      .beat([16, 10])
-      .carrier(CARRIERS.neutral)
-      .isochronic(0.5)
-      .noise('pink', 0.10)
-      .noCarrierOctaves()
-      .purpose('Gentle descent from beta back to alpha for smooth session end')
-      .build(),
-  ],
-  breathwork: {
-    name: 'Box Breath',
-    ratio: [4, 4, 4, 4],
-    description: 'Box breathing to anchor focus. Inhale 4, hold 4, exhale 4, hold 4.',
-    syncToBeat: false,
-  },
-  mantra: {
-    phonetic: 'SO-HUM',
-    pronunciation: 'soh-hum',
-    tonality: 'neutral',
-    meaning: 'I am that — anchor attention to breath rhythm',
-    repeatInterval: 8,
-    delivery: 'internal',
-  },
-  contraindications: {
-    absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'],
-    relative: ['Epilepsy or seizure history — use with medical supervision'],
-    drugInteractions: [],
-    specialPopulations: [],
-  },
-  expectedTimeline: '5-10 minutes: Noticeable focus improvement. 2 weeks daily: Habitual focus response.',
-  frequencyOfUse: 'Daily, up to 2 sessions. Best before focused work.',
-  masterGain: 0.80,
-  sampleRate: 48000,
-  bitDepth: 24,
-  globalOctaveLayers: false,
-};
-
 // ─── 2. Speaker Relaxation Session ─────────────────────────────────
 export const speakerRelaxation: ProtocolSpec = {
   id: 'speaker_relaxation_isochronic',
@@ -489,77 +393,6 @@ export const isoSleepOnset: ProtocolSpec = {
   globalOctaveLayers: false,
 };
 
-// ─── 7. ISO: Focus Block ───────────────────────────────────────────
-export const isoFocusBlock: ProtocolSpec = {
-  id: 'iso_focus_block',
-  name: 'ISO: Focus Block',
-  category: 'isochronic_speakers',
-  version: '2.0.0',
-  durationSeconds: 1500,
-  evidenceLevel: 'II',
-  citations: [
-    'Vernon, D. et al. (2003) "The effect of training distinct neurofeedback protocols." Int J Psychophysiol',
-  ],
-  usageGoal: 'Support sustained focus while preventing habituation. Speaker-compatible for office/studio environments.',
-  algorithmDescription: '16Hz beta isochronic pulses with anti-habituation stochastic drift (±0.5Hz every 60s) over 500Hz bright carrier. The stochastic frequency walking prevents the cortex from habituating to the stimulus, maintaining arousal across long work blocks.',
-  researchContext: 'Anti-habituation maintains cortical arousal. A fixed-frequency stimulus loses efficacy after 15-20 minutes as the brain adapts. The random walk within ±0.5Hz of 16Hz maintains novelty signaling while staying within the productive beta band.',
-  targetBands: ['beta'],
-  neurochemistryTargets: ['dopamine', 'norepinephrine', 'acetylcholine'],
-  phases: [
-    phase(0, 'Ramp-In')
-      .duration(120)
-      .beat([10, 16])
-      .carrier(500)
-      .isochronic(0.5)
-      .noise('pink', 0.04)
-      .noCarrierOctaves()
-      .purpose('Ramp from alpha to 16Hz beta for focus activation')
-      .build(),
-
-    phase(1, 'Sustained Focus')
-      .duration(1200)
-      .beat(16)
-      .carrier(500)
-      .isochronic(0.5)
-      .noise('pink', 0.03)
-      .gentleCarrierOctaves()
-      .stochasticJitter(12)
-      .purpose('Long-duration 16Hz beta with stochastic anti-habituation for sustained work block')
-      .build(),
-
-    phase(2, 'Wind-Down')
-      .duration(180)
-      .beat([16, 10])
-      .carrier(500)
-      .isochronic(0.5)
-      .noise('pink', 0.06)
-      .noCarrierOctaves()
-      .purpose('Clean exit ramp to alpha — prevents abrupt cognitive drop')
-      .build(),
-  ],
-  breathwork: {
-    name: 'Box Breath',
-    ratio: [4, 4, 4, 4],
-    description: 'Mental point. Box breathing maintains oxygen for cognitive work.',
-    syncToBeat: false,
-  },
-  mantra: {
-    phonetic: 'ONE',
-    pronunciation: 'wun',
-    tonality: 'focused, quiet',
-    meaning: 'Focus — one task, one mind',
-    repeatInterval: 60,
-    delivery: 'internal',
-  },
-  contraindications: { absolute: ['Epilepsy or history of seizures (rhythmic auditory stimulation)'], relative: ['Anxiety — beta may increase arousal'], drugInteractions: [], specialPopulations: [] },
-  expectedTimeline: 'Immediate: Focus within 3 minutes. Sustained: 25-minute work blocks.',
-  frequencyOfUse: 'Daily for work. Max 2 sessions/day.',
-  masterGain: 0.72,
-  sampleRate: 48000,
-  bitDepth: 24,
-  globalOctaveLayers: false,
-};
-
 // ─── 8. ISO: Alertness Burst ───────────────────────────────────────
 export const isoAlertnessBurst: ProtocolSpec = {
   id: 'iso_alertness_burst',
@@ -736,13 +569,11 @@ export const isoDistractionRelief: ProtocolSpec = {
 
 // ─── Category Export ────────────────────────────────────────────────
 export const ISOCHRONIC_SPEAKERS_SPECS: ProtocolSpec[] = [
-  speakerFocus,
   speakerRelaxation,
   isoSettleCalm,
   isoBreathingPacing,
   isoMeditationAnchor,
   isoSleepOnset,
-  isoFocusBlock,
   isoAlertnessBurst,
   isoEnergyHype,
   isoDistractionRelief,
